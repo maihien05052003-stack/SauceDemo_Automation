@@ -1,0 +1,485 @@
+<html>
+<head>
+<title>TestNG:  SauceDemo All Features</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>SauceDemo All Features</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>81/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Thu Nov 26 22:36:03 ICT 2026</td>
+</tr>
+<tr><td>Total time:</td><td>397 seconds (397698 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='feature.login.LoginTest.inputInvalidUsernameAndInvalidPassword()'><b>inputInvalidUsernameAndInvalidPassword</b><br>Test class: feature.login.LoginTest</td>
+<td></td>
+<td>1</td>
+<td>feature.login.LoginTest@59402b8f</td></tr>
+<tr>
+<td title='feature.cart.CartTest.tc10_removeSecondProductFromCart()'><b>tc10_removeSecondProductFromCart</b><br>Test class: feature.cart.CartTest</td>
+<td></td>
+<td>0</td>
+<td>feature.cart.CartTest@4b8d604b</td></tr>
+<tr>
+<td title='feature.cart.CartTest.tc12_verifyContinueShoppingButtonDisplayed()'><b>tc12_verifyContinueShoppingButtonDisplayed</b><br>Test class: feature.cart.CartTest</td>
+<td></td>
+<td>0</td>
+<td>feature.cart.CartTest@4b8d604b</td></tr>
+<tr>
+<td title='feature.login.LoginTest.inputValidUsernameAndInvalidPassword()'><b>inputValidUsernameAndInvalidPassword</b><br>Test class: feature.login.LoginTest</td>
+<td></td>
+<td>1</td>
+<td>feature.login.LoginTest@59402b8f</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutStepTwoTest.TC01_verifyCheckoutOverviewURL()'><b>TC01_verifyCheckoutOverviewURL</b><br>Test class: feature.checkout.CheckoutStepTwoTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutStepTwoTest@68c9d179</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutStepTwoTest.TC11_verifyTax()'><b>TC11_verifyTax</b><br>Test class: feature.checkout.CheckoutStepTwoTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutStepTwoTest@68c9d179</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutStepTwoTest.TC06_verifyProductDescriptions()'><b>TC06_verifyProductDescriptions</b><br>Test class: feature.checkout.CheckoutStepTwoTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutStepTwoTest@68c9d179</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutStepOneTest.TC08_clickCancelReturnToCart()'><b>TC08_clickCancelReturnToCart</b><br>Test class: feature.checkout.CheckoutStepOneTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutStepOneTest@5e7cd6cc</td></tr>
+<tr>
+<td title='feature.inventory.InventoryTest.tc09_sortProductsNameZA()'><b>tc09_sortProductsNameZA</b><br>Test class: feature.inventory.InventoryTest</td>
+<td></td>
+<td>0</td>
+<td>feature.inventory.InventoryTest@5fb759d6</td></tr>
+<tr>
+<td title='feature.login.LoginTest.inputEmptyPassword()'><b>inputEmptyPassword</b><br>Test class: feature.login.LoginTest</td>
+<td></td>
+<td>1</td>
+<td>feature.login.LoginTest@59402b8f</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutStepTwoTest.TC09_verifyProductOrder()'><b>TC09_verifyProductOrder</b><br>Test class: feature.checkout.CheckoutStepTwoTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutStepTwoTest@68c9d179</td></tr>
+<tr>
+<td title='feature.cart.CartTest.tc09_removeOneProductFromCart()'><b>tc09_removeOneProductFromCart</b><br>Test class: feature.cart.CartTest</td>
+<td></td>
+<td>0</td>
+<td>feature.cart.CartTest@4b8d604b</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutStepTwoTest.TC03_verifyProductListDisplayed()'><b>TC03_verifyProductListDisplayed</b><br>Test class: feature.checkout.CheckoutStepTwoTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutStepTwoTest@68c9d179</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutStepTwoTest.TC05_verifyProductNames()'><b>TC05_verifyProductNames</b><br>Test class: feature.checkout.CheckoutStepTwoTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutStepTwoTest@68c9d179</td></tr>
+<tr>
+<td title='feature.cart.CartTest.tc06_verifyProductDescriptionsDisplayed()'><b>tc06_verifyProductDescriptionsDisplayed</b><br>Test class: feature.cart.CartTest</td>
+<td></td>
+<td>0</td>
+<td>feature.cart.CartTest@4b8d604b</td></tr>
+<tr>
+<td title='feature.login.LoginTest.inputValidUsernameAndPassword()'><b>inputValidUsernameAndPassword</b><br>Test class: feature.login.LoginTest</td>
+<td></td>
+<td>0</td>
+<td>feature.login.LoginTest@59402b8f</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutCompleteTest.TC05_verifyCompleteMessageDisplayed()'><b>TC05_verifyCompleteMessageDisplayed</b><br>Test class: feature.checkout.CheckoutCompleteTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutCompleteTest@d554c5f</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutStepOneTest.TC04_submitWithoutFirstName()'><b>TC04_submitWithoutFirstName</b><br>Test class: feature.checkout.CheckoutStepOneTest</td>
+<td></td>
+<td>1</td>
+<td>feature.checkout.CheckoutStepOneTest@5e7cd6cc</td></tr>
+<tr>
+<td title='feature.cart.CartTest.tc08_verifySecondProductExists()'><b>tc08_verifySecondProductExists</b><br>Test class: feature.cart.CartTest</td>
+<td></td>
+<td>0</td>
+<td>feature.cart.CartTest@4b8d604b</td></tr>
+<tr>
+<td title='feature.inventory.InventoryTest.tc04_verifyProductNamesNotEmpty()'><b>tc04_verifyProductNamesNotEmpty</b><br>Test class: feature.inventory.InventoryTest</td>
+<td></td>
+<td>0</td>
+<td>feature.inventory.InventoryTest@5fb759d6</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutStepTwoTest.TC04_verifyProductCount()'><b>TC04_verifyProductCount</b><br>Test class: feature.checkout.CheckoutStepTwoTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutStepTwoTest@68c9d179</td></tr>
+<tr>
+<td title='feature.inventory.InventoryTest.tc12_addOneProductToCart()'><b>tc12_addOneProductToCart</b><br>Test class: feature.inventory.InventoryTest</td>
+<td></td>
+<td>0</td>
+<td>feature.inventory.InventoryTest@5fb759d6</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutStepTwoTest.TC15_verifyPaymentInformation()'><b>TC15_verifyPaymentInformation</b><br>Test class: feature.checkout.CheckoutStepTwoTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutStepTwoTest@68c9d179</td></tr>
+<tr>
+<td title='feature.inventory.InventoryTest.tc16_removeOneProductFromMultipleProducts()'><b>tc16_removeOneProductFromMultipleProducts</b><br>Test class: feature.inventory.InventoryTest</td>
+<td></td>
+<td>0</td>
+<td>feature.inventory.InventoryTest@5fb759d6</td></tr>
+<tr>
+<td title='feature.cart.CartTest.tc14_clickContinueShopping()'><b>tc14_clickContinueShopping</b><br>Test class: feature.cart.CartTest</td>
+<td></td>
+<td>0</td>
+<td>feature.cart.CartTest@4b8d604b</td></tr>
+<tr>
+<td title='feature.inventory.InventoryTest.tc18_verifyCartBadgeDisappearsAfterRemoveAll()'><b>tc18_verifyCartBadgeDisappearsAfterRemoveAll</b><br>Test class: feature.inventory.InventoryTest</td>
+<td></td>
+<td>0</td>
+<td>feature.inventory.InventoryTest@5fb759d6</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutStepTwoTest.TC02_verifyCheckoutOverviewTitle()'><b>TC02_verifyCheckoutOverviewTitle</b><br>Test class: feature.checkout.CheckoutStepTwoTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutStepTwoTest@68c9d179</td></tr>
+<tr>
+<td title='feature.login.LoginTest.inputInvalidUsernameAndValidPassword()'><b>inputInvalidUsernameAndValidPassword</b><br>Test class: feature.login.LoginTest</td>
+<td></td>
+<td>1</td>
+<td>feature.login.LoginTest@59402b8f</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutCompleteTest.TC08_verifyBackHomeButtonEnabled()'><b>TC08_verifyBackHomeButtonEnabled</b><br>Test class: feature.checkout.CheckoutCompleteTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutCompleteTest@d554c5f</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutStepTwoTest.TC10_verifyItemTotal()'><b>TC10_verifyItemTotal</b><br>Test class: feature.checkout.CheckoutStepTwoTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutStepTwoTest@68c9d179</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutCompleteTest.TC06_verifyPonyExpressImageDisplayed()'><b>TC06_verifyPonyExpressImageDisplayed</b><br>Test class: feature.checkout.CheckoutCompleteTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutCompleteTest@d554c5f</td></tr>
+<tr>
+<td title='feature.inventory.InventoryTest.tc02_verifyApplicationLogoDisplayed()'><b>tc02_verifyApplicationLogoDisplayed</b><br>Test class: feature.inventory.InventoryTest</td>
+<td></td>
+<td>0</td>
+<td>feature.inventory.InventoryTest@5fb759d6</td></tr>
+<tr>
+<td title='feature.cart.CartTest.tc11_verifyCartEmptyAfterRemovingAllProducts()'><b>tc11_verifyCartEmptyAfterRemovingAllProducts</b><br>Test class: feature.cart.CartTest</td>
+<td></td>
+<td>0</td>
+<td>feature.cart.CartTest@4b8d604b</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutStepOneTest.TC06_submitWithoutPostalCode()'><b>TC06_submitWithoutPostalCode</b><br>Test class: feature.checkout.CheckoutStepOneTest</td>
+<td></td>
+<td>2</td>
+<td>feature.checkout.CheckoutStepOneTest@5e7cd6cc</td></tr>
+<tr>
+<td title='feature.inventory.InventoryTest.tc15_removeProductFromCart()'><b>tc15_removeProductFromCart</b><br>Test class: feature.inventory.InventoryTest</td>
+<td></td>
+<td>0</td>
+<td>feature.inventory.InventoryTest@5fb759d6</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutCompleteTest.TC02_verifyCheckoutCompleteTitle()'><b>TC02_verifyCheckoutCompleteTitle</b><br>Test class: feature.checkout.CheckoutCompleteTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutCompleteTest@d554c5f</td></tr>
+<tr>
+<td title='feature.inventory.InventoryTest.tc01_verifyInventoryPageTitle()'><b>tc01_verifyInventoryPageTitle</b><br>Test class: feature.inventory.InventoryTest</td>
+<td></td>
+<td>0</td>
+<td>feature.inventory.InventoryTest@5fb759d6</td></tr>
+<tr>
+<td title='feature.inventory.InventoryTest.tc17_verifyRemoveButtonChangesToAddToCart()'><b>tc17_verifyRemoveButtonChangesToAddToCart</b><br>Test class: feature.inventory.InventoryTest</td>
+<td></td>
+<td>0</td>
+<td>feature.inventory.InventoryTest@5fb759d6</td></tr>
+<tr>
+<td title='feature.inventory.InventoryTest.tc14_verifyAddToCartButtonChangesToRemove()'><b>tc14_verifyAddToCartButtonChangesToRemove</b><br>Test class: feature.inventory.InventoryTest</td>
+<td></td>
+<td>0</td>
+<td>feature.inventory.InventoryTest@5fb759d6</td></tr>
+<tr>
+<td title='feature.cart.CartTest.tc15_clickCheckout()'><b>tc15_clickCheckout</b><br>Test class: feature.cart.CartTest</td>
+<td></td>
+<td>0</td>
+<td>feature.cart.CartTest@4b8d604b</td></tr>
+<tr>
+<td title='feature.inventory.InventoryTest.tc05_verifyProductPricesValid()'><b>tc05_verifyProductPricesValid</b><br>Test class: feature.inventory.InventoryTest</td>
+<td></td>
+<td>0</td>
+<td>feature.inventory.InventoryTest@5fb759d6</td></tr>
+<tr>
+<td title='feature.login.LoginTest.loginWithLockedOutUser()'><b>loginWithLockedOutUser</b><br>Test class: feature.login.LoginTest</td>
+<td></td>
+<td>0</td>
+<td>feature.login.LoginTest@59402b8f</td></tr>
+<tr>
+<td title='feature.inventory.InventoryTest.tc20_clickShoppingCartNavigatesToCartPage()'><b>tc20_clickShoppingCartNavigatesToCartPage</b><br>Test class: feature.inventory.InventoryTest</td>
+<td></td>
+<td>0</td>
+<td>feature.inventory.InventoryTest@5fb759d6</td></tr>
+<tr>
+<td title='feature.inventory.InventoryTest.tc06_verifyProductImagesDisplayed()'><b>tc06_verifyProductImagesDisplayed</b><br>Test class: feature.inventory.InventoryTest</td>
+<td></td>
+<td>0</td>
+<td>feature.inventory.InventoryTest@5fb759d6</td></tr>
+<tr>
+<td title='feature.inventory.InventoryTest.tc07_verifyProductDescriptionsDisplayed()'><b>tc07_verifyProductDescriptionsDisplayed</b><br>Test class: feature.inventory.InventoryTest</td>
+<td></td>
+<td>0</td>
+<td>feature.inventory.InventoryTest@5fb759d6</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutStepTwoTest.TC18_clickCancelReturnToInventory()'><b>TC18_clickCancelReturnToInventory</b><br>Test class: feature.checkout.CheckoutStepTwoTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutStepTwoTest@68c9d179</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutStepOneTest.TC01_verifyCheckoutStepOneTitle()'><b>TC01_verifyCheckoutStepOneTitle</b><br>Test class: feature.checkout.CheckoutStepOneTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutStepOneTest@5e7cd6cc</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutCompleteTest.TC04_verifyCompleteText()'><b>TC04_verifyCompleteText</b><br>Test class: feature.checkout.CheckoutCompleteTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutCompleteTest@d554c5f</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutStepTwoTest.TC17_verifyFinishButtonClickable()'><b>TC17_verifyFinishButtonClickable</b><br>Test class: feature.checkout.CheckoutStepTwoTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutStepTwoTest@68c9d179</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutCompleteTest.TC07_verifyBackHomeButtonDisplayed()'><b>TC07_verifyBackHomeButtonDisplayed</b><br>Test class: feature.checkout.CheckoutCompleteTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutCompleteTest@d554c5f</td></tr>
+<tr>
+<td title='feature.inventory.InventoryTest.tc10_sortProductsPriceLowToHigh()'><b>tc10_sortProductsPriceLowToHigh</b><br>Test class: feature.inventory.InventoryTest</td>
+<td></td>
+<td>0</td>
+<td>feature.inventory.InventoryTest@5fb759d6</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutStepTwoTest.TC14_verifyGrandTotalCalculation()'><b>TC14_verifyGrandTotalCalculation</b><br>Test class: feature.checkout.CheckoutStepTwoTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutStepTwoTest@68c9d179</td></tr>
+<tr>
+<td title='feature.login.LoginTest.inputEmptyUsername()'><b>inputEmptyUsername</b><br>Test class: feature.login.LoginTest</td>
+<td></td>
+<td>0</td>
+<td>feature.login.LoginTest@59402b8f</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutCompleteTest.TC11_verifyInventoryPageAfterBackHome()'><b>TC11_verifyInventoryPageAfterBackHome</b><br>Test class: feature.checkout.CheckoutCompleteTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutCompleteTest@d554c5f</td></tr>
+<tr>
+<td title='feature.inventory.InventoryTest.tc19_verifyShoppingCartIconDisplayed()'><b>tc19_verifyShoppingCartIconDisplayed</b><br>Test class: feature.inventory.InventoryTest</td>
+<td></td>
+<td>0</td>
+<td>feature.inventory.InventoryTest@5fb759d6</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutStepTwoTest.TC19_clickFinishNavigateToCheckoutComplete()'><b>TC19_clickFinishNavigateToCheckoutComplete</b><br>Test class: feature.checkout.CheckoutStepTwoTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutStepTwoTest@68c9d179</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutCompleteTest.TC12_verifyCartEmptyAfterCheckout()'><b>TC12_verifyCartEmptyAfterCheckout</b><br>Test class: feature.checkout.CheckoutCompleteTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutCompleteTest@d554c5f</td></tr>
+<tr>
+<td title='feature.cart.CartTest.tc04_verifyProductPricesDisplayed()'><b>tc04_verifyProductPricesDisplayed</b><br>Test class: feature.cart.CartTest</td>
+<td></td>
+<td>0</td>
+<td>feature.cart.CartTest@4b8d604b</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutStepTwoTest.TC08_verifyProductQuantities()'><b>TC08_verifyProductQuantities</b><br>Test class: feature.checkout.CheckoutStepTwoTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutStepTwoTest@68c9d179</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutCompleteTest.TC09_verifyBackHomeButtonText()'><b>TC09_verifyBackHomeButtonText</b><br>Test class: feature.checkout.CheckoutCompleteTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutCompleteTest@d554c5f</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutStepTwoTest.TC13_verifyItemTotalCalculation()'><b>TC13_verifyItemTotalCalculation</b><br>Test class: feature.checkout.CheckoutStepTwoTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutStepTwoTest@68c9d179</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutStepTwoTest.TC16_verifyShippingInformation()'><b>TC16_verifyShippingInformation</b><br>Test class: feature.checkout.CheckoutStepTwoTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutStepTwoTest@68c9d179</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutCompleteTest.TC03_verifyCompleteHeader()'><b>TC03_verifyCompleteHeader</b><br>Test class: feature.checkout.CheckoutCompleteTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutCompleteTest@d554c5f</td></tr>
+<tr>
+<td title='feature.cart.CartTest.tc03_verifyProductNamesDisplayed()'><b>tc03_verifyProductNamesDisplayed</b><br>Test class: feature.cart.CartTest</td>
+<td></td>
+<td>0</td>
+<td>feature.cart.CartTest@4b8d604b</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutCompleteTest.TC10_clickBackHomeReturnToInventory()'><b>TC10_clickBackHomeReturnToInventory</b><br>Test class: feature.checkout.CheckoutCompleteTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutCompleteTest@d554c5f</td></tr>
+<tr>
+<td title='feature.inventory.InventoryTest.tc03_verifyProductCount()'><b>tc03_verifyProductCount</b><br>Test class: feature.inventory.InventoryTest</td>
+<td></td>
+<td>0</td>
+<td>feature.inventory.InventoryTest@5fb759d6</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutCompleteTest.TC01_verifyCheckoutCompleteURL()'><b>TC01_verifyCheckoutCompleteURL</b><br>Test class: feature.checkout.CheckoutCompleteTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutCompleteTest@d554c5f</td></tr>
+<tr>
+<td title='feature.cart.CartTest.tc05_verifyProductQuantities()'><b>tc05_verifyProductQuantities</b><br>Test class: feature.cart.CartTest</td>
+<td></td>
+<td>0</td>
+<td>feature.cart.CartTest@4b8d604b</td></tr>
+<tr>
+<td title='feature.inventory.InventoryTest.tc08_sortProductsNameAZ()'><b>tc08_sortProductsNameAZ</b><br>Test class: feature.inventory.InventoryTest</td>
+<td></td>
+<td>0</td>
+<td>feature.inventory.InventoryTest@5fb759d6</td></tr>
+<tr>
+<td title='feature.cart.CartTest.tc01_verifyCartPageTitle()'><b>tc01_verifyCartPageTitle</b><br>Test class: feature.cart.CartTest</td>
+<td></td>
+<td>0</td>
+<td>feature.cart.CartTest@4b8d604b</td></tr>
+<tr>
+<td title='feature.cart.CartTest.tc07_verifyFirstProductExists()'><b>tc07_verifyFirstProductExists</b><br>Test class: feature.cart.CartTest</td>
+<td></td>
+<td>0</td>
+<td>feature.cart.CartTest@4b8d604b</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutStepOneTest.TC03_submitValidCustomerInformation()'><b>TC03_submitValidCustomerInformation</b><br>Test class: feature.checkout.CheckoutStepOneTest</td>
+<td></td>
+<td>1</td>
+<td>feature.checkout.CheckoutStepOneTest@5e7cd6cc</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutStepOneTest.TC02_verifyCustomerInformationFieldsDisplayed()'><b>TC02_verifyCustomerInformationFieldsDisplayed</b><br>Test class: feature.checkout.CheckoutStepOneTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutStepOneTest@5e7cd6cc</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutStepTwoTest.TC07_verifyProductPrices()'><b>TC07_verifyProductPrices</b><br>Test class: feature.checkout.CheckoutStepTwoTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutStepTwoTest@68c9d179</td></tr>
+<tr>
+<td title='feature.inventory.InventoryTest.tc11_sortProductsPriceHighToLow()'><b>tc11_sortProductsPriceHighToLow</b><br>Test class: feature.inventory.InventoryTest</td>
+<td></td>
+<td>0</td>
+<td>feature.inventory.InventoryTest@5fb759d6</td></tr>
+<tr>
+<td title='feature.inventory.InventoryTest.tc13_addMultipleProductsToCart()'><b>tc13_addMultipleProductsToCart</b><br>Test class: feature.inventory.InventoryTest</td>
+<td></td>
+<td>0</td>
+<td>feature.inventory.InventoryTest@5fb759d6</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutStepOneTest.TC07_submitWithAllFieldsEmpty()'><b>TC07_submitWithAllFieldsEmpty</b><br>Test class: feature.checkout.CheckoutStepOneTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutStepOneTest@5e7cd6cc</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutStepOneTest.TC05_submitWithoutLastName()'><b>TC05_submitWithoutLastName</b><br>Test class: feature.checkout.CheckoutStepOneTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutStepOneTest@5e7cd6cc</td></tr>
+<tr>
+<td title='feature.cart.CartTest.tc02_verifyCartItemCount()'><b>tc02_verifyCartItemCount</b><br>Test class: feature.cart.CartTest</td>
+<td></td>
+<td>0</td>
+<td>feature.cart.CartTest@4b8d604b</td></tr>
+<tr>
+<td title='feature.cart.CartTest.tc13_verifyCheckoutButtonDisplayed()'><b>tc13_verifyCheckoutButtonDisplayed</b><br>Test class: feature.cart.CartTest</td>
+<td></td>
+<td>0</td>
+<td>feature.cart.CartTest@4b8d604b</td></tr>
+<tr>
+<td title='feature.checkout.CheckoutStepTwoTest.TC12_verifyGrandTotal()'><b>TC12_verifyGrandTotal</b><br>Test class: feature.checkout.CheckoutStepTwoTest</td>
+<td></td>
+<td>0</td>
+<td>feature.checkout.CheckoutStepTwoTest@68c9d179</td></tr>
+</table><p>
+</body>
+</html>
