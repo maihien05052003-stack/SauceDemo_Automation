@@ -1,0 +1,20 @@
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="SauceDemo Automation Suite">
+
+    <test name="SauceDemo All Features">
+        <classes>
+
+            <class name="feature.login.LoginTest"/>
+            <class name="feature.inventory.InventoryTest"/>
+            <class name="feature.cart.CartTest"/>
+
+            <class name="feature.checkout.CheckoutStepOneTest"/>
+            <class name="feature.checkout.CheckoutStepTwoTest"/>
+            <class name="feature.checkout.CheckoutCompleteTest"/>
+
+        </classes>
+    </test>
+
+</suite>
