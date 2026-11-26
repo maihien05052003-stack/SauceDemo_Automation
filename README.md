@@ -165,6 +165,9 @@ Maven Surefire sẽ thực thi các testcase được khai báo trong `testng.xm
 
 Sau khi chạy kiểm thử bằng Maven, kết quả được lưu tại:
 
+## Test Report
+
+[View Automation Test Report](https://maihien05052003-stack.github.io/SauceDemo_Automation/)
 ```text
 target/surefire-reports/
 ```
